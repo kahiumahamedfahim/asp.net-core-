@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Library Mangment System.props" />
+</Project>
